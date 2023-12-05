@@ -1,5 +1,7 @@
 ## Version 3 Goals
 
+Version 3 should hopefully be coming out by the end of January
+
 **additional features**
 * further editable down to each section
 * possibility of adding images instead of text on each section
