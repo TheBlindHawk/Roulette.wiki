@@ -1,6 +1,6 @@
 ## Version 3 Goals
 
-Version 3 should hopefully be coming out by the end of January
+Version 3 should hopefully be coming out by the end of January 2024
 
 **additional features**
 * further editable down to each section
