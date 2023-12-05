@@ -8,6 +8,7 @@
 **breaking changes**
 * complete refactoring of the constructor to ease detailed customization
 * complete refactoring of the folder structure for a more future-proof structure that eases the addition of brand new features
+* removing all development libraries (currently only relies on d3-selection)
 
 **disappearing features**
 * none 
