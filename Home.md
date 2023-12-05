@@ -1,6 +1,6 @@
 ## Version 3 Goals
 
-**added features**
+**additional features**
 * further editable down to each section
 * possibility of adding images instead of text on each section
 * add React compatibility without losing JS and TS compatibility
@@ -9,7 +9,7 @@
 * complete refactoring of the constructor to ease detailed customization
 * complete refactoring of the folder structure for a more future-proof structure that eases the addition of brand new features
 
-**deleted features**
+**disappearing features**
 * none 
 
 There should be no missing features from the previous versions, changing to version 3 should be made easily possible just by changing the structure of the data passed to the constructor.
